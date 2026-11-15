@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="920" viewBox="0 0 1000 920">
+<rect width="100%" height="100%" fill="#0f172a"/>
+<style>text{font:13px sans-serif;fill:#e2e8f0}.title{font:bold 16px sans-serif}</style>
+<text x="75" y="30" class="title">PPO standing progress</text>
+<text x="75" y="58" class="title">Standing time (seconds)</text>
+<line x1="75" y1="76.0" x2="965" y2="76.0" stroke="#334155"/>
+<text x="8" y="80.0">10.00</text>
+<line x1="75" y1="118.3" x2="965" y2="118.3" stroke="#334155"/>
+<text x="8" y="122.3">6.67</text>
+<line x1="75" y1="160.7" x2="965" y2="160.7" stroke="#334155"/>
+<text x="8" y="164.7">3.33</text>
+<line x1="75" y1="203.0" x2="965" y2="203.0" stroke="#334155"/>
+<text x="8" y="207.0">0.00</text>
+<polyline points="75.0,193.4 520.0,190.9 965.0,188.4" fill="none" stroke="#38bdf8" stroke-width="2"/>
+<circle cx="75.0" cy="193.4" r="2.5" fill="#38bdf8"/>
+<circle cx="520.0" cy="190.9" r="2.5" fill="#38bdf8"/>
+<circle cx="965.0" cy="188.4" r="2.5" fill="#38bdf8"/>
+<polyline points="75.0,192.6 520.0,189.6 965.0,186.6" fill="none" stroke="#f59e0b" stroke-width="2"/>
+<circle cx="75.0" cy="192.6" r="2.5" fill="#f59e0b"/>
+<circle cx="520.0" cy="189.6" r="2.5" fill="#f59e0b"/>
+<circle cx="965.0" cy="186.6" r="2.5" fill="#f59e0b"/>
+<rect x="75" y="214" width="11" height="11" fill="#38bdf8"/>
+<text x="91" y="223">median</text>
+<rect x="150" y="214" width="11" height="11" fill="#f59e0b"/>
+<text x="166" y="223">mean</text>
+<text x="865" y="91">step 24576</text>
+<text x="75" y="273" class="title">Standing and contact fractions</text>
+<line x1="75" y1="291.0" x2="965" y2="291.0" stroke="#334155"/>
+<text x="8" y="295.0">1.00</text>
+<line x1="75" y1="333.3" x2="965" y2="333.3" stroke="#334155"/>
+<text x="8" y="337.3">0.67</text>
+<line x1="75" y1="375.7" x2="965" y2="375.7" stroke="#334155"/>
+<text x="8" y="379.7">0.33</text>
+<line x1="75" y1="418.0" x2="965" y2="418.0" stroke="#334155"/>
+<text x="8" y="422.0">0.00</text>
+<polyline points="75.0,418.0 520.0,418.0 965.0,418.0" fill="none" stroke="#22c55e" stroke-width="2"/>
+<circle cx="75.0" cy="418.0" r="2.5" fill="#22c55e"/>
+<circle cx="520.0" cy="418.0" r="2.5" fill="#22c55e"/>
+<circle cx="965.0" cy="418.0" r="2.5" fill="#22c55e"/>
+<polyline points="75.0,339.7 520.0,330.8 965.0,327.1" fill="none" stroke="#38bdf8" stroke-width="2"/>
+<circle cx="75.0" cy="339.7" r="2.5" fill="#38bdf8"/>
+<circle cx="520.0" cy="330.8" r="2.5" fill="#38bdf8"/>
+<circle cx="965.0" cy="327.1" r="2.5" fill="#38bdf8"/>
+<polyline points="75.0,315.9 520.0,309.1 965.0,306.3" fill="none" stroke="#f59e0b" stroke-width="2"/>
+<circle cx="75.0" cy="315.9" r="2.5" fill="#f59e0b"/>
+<circle cx="520.0" cy="309.1" r="2.5" fill="#f59e0b"/>
+<circle cx="965.0" cy="306.3" r="2.5" fill="#f59e0b"/>
+<polyline points="75.0,415.6 520.0,416.0 965.0,415.3" fill="none" stroke="#ef4444" stroke-width="2"/>
+<circle cx="75.0" cy="415.6" r="2.5" fill="#ef4444"/>
+<circle cx="520.0" cy="416.0" r="2.5" fill="#ef4444"/>
+<circle cx="965.0" cy="415.3" r="2.5" fill="#ef4444"/>
+<polyline points="75.0,418.0 520.0,418.0 965.0,418.0" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<circle cx="75.0" cy="418.0" r="2.5" fill="#a78bfa"/>
+<circle cx="520.0" cy="418.0" r="2.5" fill="#a78bfa"/>
+<circle cx="965.0" cy="418.0" r="2.5" fill="#a78bfa"/>
+<rect x="75" y="429" width="11" height="11" fill="#22c55e"/>
+<text x="91" y="438">success</text>
+<rect x="158" y="429" width="11" height="11" fill="#38bdf8"/>
+<text x="174" y="438">valid pose</text>
+<rect x="265" y="429" width="11" height="11" fill="#f59e0b"/>
+<text x="281" y="438">foot contact</text>
+<rect x="388" y="429" width="11" height="11" fill="#ef4444"/>
+<text x="404" y="438">other support</text>
+<rect x="519" y="429" width="11" height="11" fill="#a78bfa"/>
+<text x="535" y="438">wall contact</text>
+<text x="865" y="306">step 24576</text>
+<text x="75" y="488" class="title">Mean joint action magnitude</text>
+<line x1="75" y1="506.0" x2="965" y2="506.0" stroke="#334155"/>
+<text x="8" y="510.0">1.00</text>
+<line x1="75" y1="548.3" x2="965" y2="548.3" stroke="#334155"/>
+<text x="8" y="552.3">0.67</text>
+<line x1="75" y1="590.7" x2="965" y2="590.7" stroke="#334155"/>
+<text x="8" y="594.7">0.33</text>
+<line x1="75" y1="633.0" x2="965" y2="633.0" stroke="#334155"/>
+<text x="8" y="637.0">0.00</text>
+<polyline points="75.0,618.3 520.0,600.6 965.0,593.6" fill="none" stroke="#38bdf8" stroke-width="2"/>
+<circle cx="75.0" cy="618.3" r="2.5" fill="#38bdf8"/>
+<circle cx="520.0" cy="600.6" r="2.5" fill="#38bdf8"/>
+<circle cx="965.0" cy="593.6" r="2.5" fill="#38bdf8"/>
+<rect x="75" y="644" width="11" height="11" fill="#38bdf8"/>
+<text x="91" y="653">action</text>
+<text x="865" y="521">step 24576</text>
+<text x="75" y="703" class="title">Mean episode reward components</text>
+<line x1="75" y1="721.0" x2="965" y2="721.0" stroke="#334155"/>
+<text x="8" y="725.0">1.29</text>
+<line x1="75" y1="763.3" x2="965" y2="763.3" stroke="#334155"/>
+<text x="8" y="767.3">0.78</text>
+<line x1="75" y1="805.7" x2="965" y2="805.7" stroke="#334155"/>
+<text x="8" y="809.7">0.26</text>
+<line x1="75" y1="848.0" x2="965" y2="848.0" stroke="#334155"/>
+<text x="8" y="852.0">-0.25</text>
+<polyline points="75.0,760.2 520.0,740.2 965.0,721.0" fill="none" stroke="#38bdf8" stroke-width="2"/>
+<circle cx="75.0" cy="760.2" r="2.5" fill="#38bdf8"/>
+<circle cx="520.0" cy="740.2" r="2.5" fill="#38bdf8"/>
+<circle cx="965.0" cy="721.0" r="2.5" fill="#38bdf8"/>
+<polyline points="75.0,819.6 520.0,816.6 965.0,813.6" fill="none" stroke="#f59e0b" stroke-width="2"/>
+<circle cx="75.0" cy="819.6" r="2.5" fill="#f59e0b"/>
+<circle cx="520.0" cy="816.6" r="2.5" fill="#f59e0b"/>
+<circle cx="965.0" cy="813.6" r="2.5" fill="#f59e0b"/>
+<polyline points="75.0,820.9 520.0,818.6 965.0,816.1" fill="none" stroke="#22c55e" stroke-width="2"/>
+<circle cx="75.0" cy="820.9" r="2.5" fill="#22c55e"/>
+<circle cx="520.0" cy="818.6" r="2.5" fill="#22c55e"/>
+<circle cx="965.0" cy="816.1" r="2.5" fill="#22c55e"/>
+<polyline points="75.0,813.7 520.0,808.4 965.0,803.6" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<circle cx="75.0" cy="813.7" r="2.5" fill="#a78bfa"/>
+<circle cx="520.0" cy="808.4" r="2.5" fill="#a78bfa"/>
+<circle cx="965.0" cy="803.6" r="2.5" fill="#a78bfa"/>
+<polyline points="75.0,828.5 520.0,828.5 965.0,828.9" fill="none" stroke="#ef4444" stroke-width="2"/>
+<circle cx="75.0" cy="828.5" r="2.5" fill="#ef4444"/>
+<circle cx="520.0" cy="828.5" r="2.5" fill="#ef4444"/>
+<circle cx="965.0" cy="828.9" r="2.5" fill="#ef4444"/>
+<polyline points="75.0,827.4 520.0,827.4 965.0,827.4" fill="none" stroke="#fb7185" stroke-width="2"/>
+<circle cx="75.0" cy="827.4" r="2.5" fill="#fb7185"/>
+<circle cx="520.0" cy="827.4" r="2.5" fill="#fb7185"/>
+<circle cx="965.0" cy="827.4" r="2.5" fill="#fb7185"/>
+<polyline points="75.0,827.4 520.0,827.7 965.0,827.9" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="75.0" cy="827.4" r="2.5" fill="#94a3b8"/>
+<circle cx="520.0" cy="827.7" r="2.5" fill="#94a3b8"/>
+<circle cx="965.0" cy="827.9" r="2.5" fill="#94a3b8"/>
+<polyline points="75.0,827.4 520.0,827.4 965.0,827.4" fill="none" stroke="#f97316" stroke-width="2"/>
+<circle cx="75.0" cy="827.4" r="2.5" fill="#f97316"/>
+<circle cx="520.0" cy="827.4" r="2.5" fill="#f97316"/>
+<circle cx="965.0" cy="827.4" r="2.5" fill="#f97316"/>
+<polyline points="75.0,848.0 520.0,848.0 965.0,848.0" fill="none" stroke="#e879f9" stroke-width="2"/>
+<circle cx="75.0" cy="848.0" r="2.5" fill="#e879f9"/>
+<circle cx="520.0" cy="848.0" r="2.5" fill="#e879f9"/>
+<circle cx="965.0" cy="848.0" r="2.5" fill="#e879f9"/>
+<polyline points="75.0,827.6 520.0,827.7 965.0,834.4" fill="none" stroke="#38bdf8" stroke-width="2"/>
+<circle cx="75.0" cy="827.6" r="2.5" fill="#38bdf8"/>
+<circle cx="520.0" cy="827.7" r="2.5" fill="#38bdf8"/>
+<circle cx="965.0" cy="834.4" r="2.5" fill="#38bdf8"/>
+<polyline points="75.0,829.6 520.0,830.5 965.0,832.0" fill="none" stroke="#f59e0b" stroke-width="2"/>
+<circle cx="75.0" cy="829.6" r="2.5" fill="#f59e0b"/>
+<circle cx="520.0" cy="830.5" r="2.5" fill="#f59e0b"/>
+<circle cx="965.0" cy="832.0" r="2.5" fill="#f59e0b"/>
+<polyline points="75.0,828.2 520.0,829.6 965.0,830.7" fill="none" stroke="#22c55e" stroke-width="2"/>
+<circle cx="75.0" cy="828.2" r="2.5" fill="#22c55e"/>
+<circle cx="520.0" cy="829.6" r="2.5" fill="#22c55e"/>
+<circle cx="965.0" cy="830.7" r="2.5" fill="#22c55e"/>
+<polyline points="75.0,812.8 520.0,809.5 965.0,837.0" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<circle cx="75.0" cy="812.8" r="2.5" fill="#a78bfa"/>
+<circle cx="520.0" cy="809.5" r="2.5" fill="#a78bfa"/>
+<circle cx="965.0" cy="837.0" r="2.5" fill="#a78bfa"/>
+<polyline points="75.0,825.7 520.0,824.5 965.0,821.3" fill="none" stroke="#ef4444" stroke-width="2"/>
+<circle cx="75.0" cy="825.7" r="2.5" fill="#ef4444"/>
+<circle cx="520.0" cy="824.5" r="2.5" fill="#ef4444"/>
+<circle cx="965.0" cy="821.3" r="2.5" fill="#ef4444"/>
+<rect x="75" y="859" width="11" height="11" fill="#38bdf8"/>
+<text x="91" y="868">survival</text>
+<rect x="166" y="859" width="11" height="11" fill="#f59e0b"/>
+<text x="182" y="868">height</text>
+<rect x="241" y="859" width="11" height="11" fill="#22c55e"/>
+<text x="257" y="868">upright</text>
+<rect x="324" y="859" width="11" height="11" fill="#a78bfa"/>
+<text x="340" y="868">feet</text>
+<rect x="383" y="859" width="11" height="11" fill="#ef4444"/>
+<text x="399" y="868">other_support</text>
+<rect x="514" y="859" width="11" height="11" fill="#fb7185"/>
+<text x="530" y="868">wall</text>
+<rect x="573" y="859" width="11" height="11" fill="#94a3b8"/>
+<text x="589" y="868">effort</text>
+<rect x="648" y="859" width="11" height="11" fill="#f97316"/>
+<text x="664" y="868">action_change</text>
+<rect x="779" y="859" width="11" height="11" fill="#e879f9"/>
+<text x="795" y="868">fall</text>
+<rect x="75" y="877" width="11" height="11" fill="#38bdf8"/>
+<text x="91" y="886">stance_width</text>
+<rect x="198" y="877" width="11" height="11" fill="#f59e0b"/>
+<text x="214" y="886">foot_slip</text>
+<rect x="297" y="877" width="11" height="11" fill="#22c55e"/>
+<text x="313" y="886">extra_effort</text>
+<rect x="420" y="877" width="11" height="11" fill="#a78bfa"/>
+<text x="436" y="886">stance_control</text>
+<rect x="559" y="877" width="11" height="11" fill="#ef4444"/>
+<text x="575" y="886">compact_stance</text>
+<text x="865" y="736">step 24576</text>
+</svg>
