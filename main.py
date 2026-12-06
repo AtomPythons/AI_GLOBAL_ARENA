@@ -16,13 +16,9 @@ LINE_COLOR = (200, 200, 200)
 
 class Point:
     def __init__(self, x, y, radius):
-        #self.x = x
-        #self.y = y
         self.position = pygame.Vector2(x,y)
         self.radius = radius
-        
-        #self.vx = 0
-        #self.vy = 0
+
         self.velocity = pygame.Vector2(0,0)
         self.acceleration = pygame.Vector2(0,0)
 
@@ -36,20 +32,6 @@ class Point:
 
         self.acceleration *=0
 
-        #self.position += self.velocity
-        #acceleration_x = 0
-        #self.vx += acceleration_x
-        #self.x += self.vx
-        
-
-        #acceleration_y = 0.118
-        #self.vy += acceleration_y
-        #self.y += self.vy
-
-        #if self.y + self.radius >= FLOOR_Y:
-            #self.y = FLOOR_Y - self.radius
-            #self.vy *= -0.80
-    
     def solve_floor_collision(self):
         if self.position.y + self.radius > FLOOR_Y:
             self.position.y = FLOOR_Y - self.radius
@@ -103,8 +85,6 @@ def draw_world(screen):
     pygame.draw.line(screen, LINE_COLOR, (0, FLOOR_Y), (500, FLOOR_Y), 2)
 
 def main():
-    # SOME CODE FROM DEVELOPER(IGOR)
-    #ok
     pygame.init()
 
     screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
@@ -215,8 +195,6 @@ def main():
         for current_point in points:
             current_point.draw(screen)
 
-        
-        #bone1.draw(screen)
         for bone in bones:
             bone.draw(screen)
         

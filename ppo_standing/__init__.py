@@ -1,1 +1,1 @@
-"""PPO environment, training command and viewer for the standing task."""
+"""Environment, training command and viewer for the standing task."""

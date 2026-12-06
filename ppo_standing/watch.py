@@ -1,4 +1,4 @@
-"""Watch a saved PPO standing policy in the same physics environment."""
+"""Watch a saved standing policy in the physics environment."""
 
 import argparse
 import hashlib
@@ -31,7 +31,7 @@ def best_available_model():
     models = list(model_dir.glob("*/best.zip"))
     if not models:
         raise FileNotFoundError(
-            "No PPO best.zip found. Pass --model or train a PPO model first.")
+            "No best.zip found. Pass --model or train a model first.")
     completed = []
     for path in models:
         manifest_path = path.parent / "manifest.json"
@@ -115,7 +115,6 @@ def load_model_environment(path, episode_seconds=None):
 def draw_view(screen, font, small_font, env, info, action, model_enabled,
               paused, finished, show_labels, seed, model_name, total_reward,
               calibrated=False):
-    """Draw the current physical state and a readable diagnostics panel."""
     screen.fill(physics.BACKGROUND)
     pygame.draw.rect(screen, physics.FLOOR_COLOR,
                      (0, physics.FLOOR_Y, physics.SCREEN_WIDTH,
@@ -139,7 +138,7 @@ def draw_view(screen, font, small_font, env, info, action, model_enabled,
     def line(label, y, color=physics.TEXT_COLOR):
         screen.blit(font.render(label, True, color), (x, y))
 
-    line("PPO standing", 14)
+    line("Standing demo", 14)
     line(model_name[:38], 38, MUTED_COLOR)
     line(f"Seed: {seed}   Assist: OFF", 70, GOOD_COLOR)
     state = ("FELL" if info["is_fallen"] else
@@ -183,11 +182,10 @@ def draw_view(screen, font, small_font, env, info, action, model_enabled,
                               abs(extent), 7))
     pygame.draw.line(screen, (54, 67, 83), (x, 452),
                      (panel_x + PANEL_WIDTH - 16, 452))
-    mode = ("PPO + audit correction" if calibrated else "PPO") if model_enabled \
+    mode = ("model with audit correction" if calibrated else "model") if model_enabled \
         else "zero action"
     line(f"Mode: {mode}", 459)
     line("R replay   N next   M compare", 477, MUTED_COLOR)
-    # Space pauses, L toggles labels, Esc quits (also shown in window caption).
     pygame.display.flip()
 
 
@@ -197,7 +195,7 @@ def watch(model, env, model_name, first_seed, corrections=None):
     try:
         screen = pygame.display.set_mode(WINDOW_SIZE)
         pygame.display.set_caption(
-            "AI Arena PPO | R replay | N next | M compare | Space pause | L labels | Esc quit")
+            "AI Arena | R replay | N next | M compare | Space pause | L labels | Esc quit")
         font = pygame.font.SysFont(None, 20)
         small_font = pygame.font.SysFont(None, 16)
         clock = pygame.time.Clock()
@@ -268,7 +266,7 @@ def watch(model, env, model_name, first_seed, corrections=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", type=Path,
-                        help="PPO .zip model (default: best evaluated run)")
+                        help="Model .zip file (default: best evaluated run)")
     parser.add_argument("--seed", type=int, default=30_000,
                         help="Starting pose seed (default: 30000)")
     parser.add_argument("--episode-seconds", type=float,

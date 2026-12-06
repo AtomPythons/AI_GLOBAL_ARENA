@@ -1,4 +1,4 @@
-"""Train, resume, or evaluate an unassisted PPO standing policy."""
+"""Train, resume, or evaluate a standing policy."""
 
 import argparse
 from datetime import datetime, timezone
@@ -228,7 +228,7 @@ def write_progress_svg(run_dir):
            '<rect width="100%" height="100%" fill="#0f172a"/>',
            '<style>text{font:13px sans-serif;fill:#e2e8f0}'
            '.title{font:bold 16px sans-serif}</style>',
-           '<text x="75" y="30" class="title">PPO standing progress</text>']
+           '<text x="75" y="30" class="title">Standing training progress</text>']
     first_step, last_step = rows[0]["steps"], rows[-1]["steps"]
     for index, (title, low, high, series) in enumerate(charts):
         top = 58 + index * 215
@@ -356,7 +356,7 @@ class StandingProgress(BaseCallback):
                   self.watch_seed)
 
     def _on_training_end(self):
-        # _on_step evaluates before PPO trains on the most recent rollout.
+        # _on_step evaluates before the most recent rollout is used for training.
         # Evaluate once more after the final optimizer update.
         self.evaluate(phase="final")
         self.model.save(self.run_dir / "last.zip")
@@ -506,7 +506,7 @@ def main():
         if (not 0 < args.learning_rate or not 0 < args.gamma <= 1
                 or not 0 < args.gae_lambda <= 1 or args.ent_coef < 0
                 or not 0 < args.clip_range):
-            raise ValueError("Invalid PPO optimization settings")
+            raise ValueError("Invalid optimization settings")
         if (not np.isfinite(args.static_mu)
                 or not np.isfinite(args.kinetic_mu)
                 or args.static_mu < args.kinetic_mu
@@ -514,9 +514,9 @@ def main():
             raise ValueError("Require static_mu >= kinetic_mu >= 0")
         rollout_size = args.n_steps * args.num_envs
         if args.batch_size > rollout_size:
-            raise ValueError("Batch size exceeds the PPO rollout size")
+            raise ValueError("Batch size exceeds the rollout size")
         if rollout_size <= 1:
-            raise ValueError("PPO rollout needs at least two transitions")
+            raise ValueError("Rollout needs at least two transitions")
         config = {
             "seed": args.seed, "num_envs": args.num_envs,
             "episode_seconds": args.episode_seconds,
